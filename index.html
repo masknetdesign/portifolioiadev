@@ -5,16 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>IA Dev — Sites, landing pages e apps</title>
 <meta name="description" content="IA Dev — estúdio de sites, landing pages e apps. Design próprio, código limpo e botão de WhatsApp que gera pedido. Orçamento direto com quem faz." />
-<meta name="theme-color" content="#FAF6EE" />
+<meta name="theme-color" content="#171310" />
 <meta property="og:title" content="IA Dev — Sites, landing pages e apps" />
 <meta property="og:description" content="Design próprio e código limpo. Site que carrega rápido e traz pedido no WhatsApp." />
 <meta property="og:type" content="website" />
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 630'%3E%3Crect fill='%23171310' width='1200' height='630'/%3E%3Ctext x='600' y='300' font-family='Arial,sans-serif' font-weight='900' font-size='80' text-anchor='middle' fill='%23FAF6EE'%3EIA Dev%3C/text%3E%3Ctext x='600' y='380' font-family='Arial,sans-serif' font-weight='500' font-size='28' text-anchor='middle' fill='%23FF4D00'%3ESites que vendem%3C/text%3E%3C/svg%3E" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23171310'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-weight='800' font-size='24' text-anchor='middle' fill='%23FAF6EE'%3EIA%3C/text%3E%3Crect x='14' y='44' width='36' height='6' fill='%23FF4D00'/%3E%3C/svg%3E" />
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22IA%20Dev%22%2C%22short_name%22%3A%22IA%20Dev%22%2C%22start_url%22%3A%22%2F%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23171310%22%2C%22theme_color%22%3A%22%23FF4D00%22%7D" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='36' fill='%23171310'/%3E%3Ctext x='90' y='115' font-family='Arial,sans-serif' font-weight='800' font-size='68' text-anchor='middle' fill='%23FAF6EE'%3EIA%3C/text%3E%3Crect x='40' y='124' width='100' height='16' fill='%23FF4D00'/%3E%3C/svg%3E" />
 <script>document.documentElement.classList.add('js');</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600&display=swap" onload="this.rel='stylesheet'">
+<link rel="preload" as="style" href="styles.css">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@400;500;600&display=swap"></noscript>
+<link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -35,7 +38,7 @@
     <div class="header-cta">
       <a class="btn btn-dark btn-small" href="https://wa.me/5511988896517?text=Ol%C3%A1%20IA%20Dev!%20Vi%20o%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento</a>
     </div>
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
       <span></span><span></span>
     </button>
   </div>
@@ -43,11 +46,11 @@
 
 <main id="conteudo">
 <!-- HERO -->
-<section class="hero">
+<section class="hero reveal" aria-labelledby="hero-title">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="kicker"><span class="kicker-rule"></span>Estúdio pequeno, atendimento direto</p>
-      <h1>Site bom é o que lota seu WhatsApp de pedido.</h1>
+      <p class="kicker"><span class="kicker-rule" aria-hidden="true"></span>Estúdio pequeno, atendimento direto</p>
+      <h1 id="hero-title">Site bom é o que lota seu WhatsApp de pedido.</h1>
       <p class="lede">A IA Dev desenha e programa cada página do zero para o seu negócio. Nada de template pronto: layout seu, texto ajustado para vender e abertura em menos de 1 segundo no celular.</p>
       <div class="hero-actions">
         <a class="btn btn-accent btn-large" href="https://wa.me/5511988896517?text=Ol%C3%A1%20IA%20Dev!%20Quero%20um%20site%20que%20venda%20mais." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a>
@@ -61,8 +64,8 @@
     </div>
 
     <div class="hero-visual">
-      <div class="browser">
-        <div class="browser-top"><span class="lights"><i></i><i></i><i></i></span><span class="url">trigodouro.com.br</span><span class="stamp">no ar</span></div>
+      <figure class="browser" aria-label="Exemplo: site de padaria com pedido no WhatsApp">
+        <div class="browser-top"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">trigodouro.com.br</span><span class="stamp">no ar</span></div>
         <div class="mini">
           <p class="mini-eyebrow">Padaria · Vila Mariana</p>
           <p class="mini-title">Pão quente saindo, peça sem fila.</p>
@@ -77,25 +80,24 @@
             <div><strong>Café coado</strong><span>R$ 6,00</span></div>
           </div>
         </div>
-      </div>
-      <p class="caption">Exemplo de estrutura: página de pedido para comércio local. Cada cliente ganha a sua, com suas fotos e seus preços.</p>
+        <figcaption class="caption">Exemplo real de estrutura: página de pedido para comércio local. Cada cliente ganha a sua, com suas fotos e seus preços.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<div class="wrap"><hr class="rule" /></div>
+<div class="wrap"><hr class="rule" aria-hidden="true" /></div>
 
 <!-- SERVIÇOS -->
-<section class="section" id="servicos">
+<section class="section reveal" id="servicos" aria-labelledby="servicos-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker"><span class="kicker-rule"></span>Serviços</p>
-      <h2>Três formatos, um objetivo: contato entrando.</h2>
+      <h2 id="servicos-title">Três formatos, um objetivo: contato entrando.</h2>
       <p class="sub">Todos incluem layout exclusivo, versão de celular revisada pixel a pixel e botão de WhatsApp no lugar certo. Você aprova o desenho antes de qualquer código.</p>
     </div>
     <div class="svc-list">
       <article class="svc-row">
-        <span class="svc-num">01</span>
+        <span class="svc-num" aria-hidden="true">01</span>
         <div class="svc-main">
           <h3>Sites para negócio local</h3>
           <p>Para quem precisa passar confiança e aparecer no Google: apresentação, serviços, fotos, avaliações, mapa e contato em até 6 páginas.</p>
@@ -107,7 +109,7 @@
         </div>
       </article>
       <article class="svc-row">
-        <span class="svc-num">02</span>
+        <span class="svc-num" aria-hidden="true">02</span>
         <div class="svc-main">
           <h3>Landing page para anúncio</h3>
           <p>Página única com um só trabalho: transformar clique em conversa. Texto enxuto, prova, oferta e pixel configurado para Meta e Google Ads.</p>
@@ -119,7 +121,7 @@
         </div>
       </article>
       <article class="svc-row">
-        <span class="svc-num">03</span>
+        <span class="svc-num" aria-hidden="true">03</span>
         <div class="svc-main">
           <h3>Apps e áreas internas</h3>
           <p>Catálogo com pedido, agenda online, área do aluno, painel simples. Funciona no celular como app, sem instalar nada.</p>
@@ -135,49 +137,48 @@
 </section>
 
 <!-- TRABALHOS -->
-<section class="section section-dark" id="trabalhos">
+<section class="section section-dark reveal" id="trabalhos" aria-labelledby="trabalhos-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker light"><span class="kicker-rule"></span>Trabalhos</p>
-      <h2>O que muda quando o site é feito para vender.</h2>
+      <h2 id="trabalhos-title">O que muda quando o site é feito para vender.</h2>
     </div>
-    <div class="filters" role="group" aria-label="Filtrar trabalhos">
-      <button class="filter active" data-filter="all" aria-pressed="true">Todos</button>
-      <button class="filter" data-filter="landing" aria-pressed="false">Landing pages</button>
-      <button class="filter" data-filter="site" aria-pressed="false">Sites</button>
-      <button class="filter" data-filter="app" aria-pressed="false">Apps</button>
+    <div class="filters" role="tablist" aria-label="Filtrar trabalhos">
+      <button class="filter active" role="tab" aria-selected="true" data-filter="all" aria-controls="workGrid" id="filter-all">Todos</button>
+      <button class="filter" role="tab" aria-selected="false" data-filter="landing" aria-controls="workGrid" id="filter-landing">Landing pages</button>
+      <button class="filter" role="tab" aria-selected="false" data-filter="site" aria-controls="workGrid" id="filter-site">Sites</button>
+      <button class="filter" role="tab" aria-selected="false" data-filter="app" aria-controls="workGrid" id="filter-app">Apps</button>
     </div>
-    <div class="grid-work" id="workGrid">
-      <article class="work" data-cat="landing">
+    <div class="grid-work" id="workGrid" role="tabpanel" aria-labelledby="trabalhos-title">
+      <article class="work reveal" data-cat="landing" aria-labelledby="work1-title">
         <div class="work-frame">
           <span class="work-bar">essenza • agendamento</span>
-          <div class="wire w1"><strong>Agende sua avaliação</strong><span></span><em>Chamar no WhatsApp</em></div>
+          <div class="wire w1"><strong>Agende sua avaliação</strong><span aria-hidden="true"></span><em>Chamar no WhatsApp</em></div>
         </div>
-        <h3>Clínica Essenza</h3>
+        <h3 id="work1-title">Clínica Essenza</h3>
         <p>Landing de agendamento. Antes: visitante saía sem agir. Depois: botão de horário em cada dobra, 180 conversas por mês.</p>
       </article>
-      <article class="work" data-cat="site">
+      <article class="work reveal" data-cat="site" aria-labelledby="work2-title">
         <div class="work-frame">
           <span class="work-bar">prado advocacia</span>
-          <div class="wire w2"><strong>Direito trabalhista</strong><i></i><span></span><span></span></div>
+          <div class="wire w2"><strong>Direito trabalhista</strong><i aria-hidden="true"></i><span aria-hidden="true"></span><span aria-hidden="true"></span></div>
         </div>
-        <h3>Advocacia Prado</h3>
+        <h3 id="work2-title">Advocacia Prado</h3>
         <p>Site institucional com página por área de atuação. Passou a receber contato qualificado vindo do Google.</p>
       </article>
-      <article class="work" data-cat="app">
+      <article class="work reveal" data-cat="app" aria-labelledby="work3-title">
         <div class="work-frame">
           <span class="work-bar">fitplan • área do aluno</span>
-          <div class="wire w3"><em>Treino de hoje</em><span></span><span></span><span></span></div>
+          <div class="wire w3"><em>Treino de hoje</em><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></div>
         </div>
-        <h3>FitPlan</h3>
+        <h3 id="work3-title">FitPlan</h3>
         <p>Catálogo e área do aluno que abre como app no celular. Trocou planilha e PDF por link único.</p>
       </article>
-      <article class="work" data-cat="landing">
+      <article class="work reveal" data-cat="landing" aria-labelledby="work4-title">
         <div class="work-frame">
           <span class="work-bar">litoral imóveis</span>
           <div class="wire w4"><strong>2 quartos, 5 min da praia</strong><em>Quero visitar</em></div>
         </div>
-        <h3>Litoral Imóveis</h3>
+        <h3 id="work4-title">Litoral Imóveis</h3>
         <p>Página para tráfego pago com filtro de imóveis e retorno em 3,2 vezes mais visitas agendadas.</p>
       </article>
     </div>
@@ -186,11 +187,10 @@
 </section>
 
 <!-- PROCESSO -->
-<section class="section" id="processo">
+<section class="section reveal" id="processo" aria-labelledby="processo-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker"><span class="kicker-rule"></span>Como funciona</p>
-      <h2>Do primeiro contato ao site no ar.</h2>
+      <h2 id="processo-title">Do primeiro contato ao site no ar.</h2>
     </div>
     <ol class="timeline">
       <li><span class="t-num">Passo 1</span><h3>Conversa no WhatsApp</h3><p>Você conta o que vende e para quem. Eu digo na hora se o ideal é site, landing ou app, com prazo fechado.</p></li>
@@ -201,29 +201,38 @@
   </div>
 </section>
 
-<div class="wrap"><hr class="rule" /></div>
+<div class="wrap"><hr class="rule" aria-hidden="true" /></div>
 
 <!-- DEPOIMENTOS -->
-<section class="section" id="depoimentos">
+<section class="section reveal" id="depoimentos" aria-labelledby="depoimentos-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker"><span class="kicker-rule"></span>Quem contratou</p>
-      <h2>Recado de quem já colocou no ar.</h2>
+      <h2 id="depoimentos-title">Recado de quem já colocou no ar.</h2>
     </div>
     <div class="quotes">
-      <blockquote>“Dobrou meus agendamentos em um mês. A página ficou a cara da clínica e o botão de horário funciona muito bem.”<footer><strong>Mariana Costa</strong> — Clínica Essenza</footer></blockquote>
-      <blockquote>“Em dez dias estava no ar e já aparecendo no Google. O escritório ganhou outra credibilidade.”<footer><strong>João Prado</strong> — Advocacia Prado</footer></blockquote>
-      <blockquote>“Se pagou na primeira semana. O pedido cai direto no meu WhatsApp, sem taxa de aplicativo.”<footer><strong>Ana Lima</strong> — Trigo d'Ouro</footer></blockquote>
+      <blockquote class="quote-main">
+        <p>“Dobrou meus agendamentos em um mês. A página ficou a cara da clínica e o botão de horário funciona muito bem.”</p>
+        <footer><strong>Mariana Costa</strong> — Clínica Essenza</footer>
+      </blockquote>
+      <div class="quote-pair">
+        <blockquote>
+          <p>“Em dez dias estava no ar e já aparecendo no Google. O escritório ganhou outra credibilidade.”</p>
+          <footer><strong>João Prado</strong> — Advocacia Prado</footer>
+        </blockquote>
+        <blockquote>
+          <p>“Se pagou na primeira semana. O pedido cai direto no meu WhatsApp, sem taxa de aplicativo.”</p>
+          <footer><strong>Ana Lima</strong> — Trigo d'Ouro</footer>
+        </blockquote>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- PREÇOS -->
-<section class="section section-paper" id="precos">
+<section class="section section-paper reveal" id="precos" aria-labelledby="precos-title">
   <div class="wrap">
     <div class="section-head">
-      <p class="kicker"><span class="kicker-rule"></span>Valores</p>
-      <h2>Preço fechado antes de começar.</h2>
+      <h2 id="precos-title">Preço fechado antes de começar.</h2>
       <p class="sub">50% para iniciar, 50% na entrega. Pix ou cartão. Sem mensalidade obrigatória.</p>
     </div>
     <div class="plans">
@@ -235,7 +244,7 @@
         <a class="btn btn-line btn-small" href="https://wa.me/5511988896517?text=Quero%20o%20plano%20Start" target="_blank" rel="noopener">Quero o Start</a>
       </div>
       <div class="plan plan-main">
-        <p class="plan-stamp">o mais contratado</p>
+        <span class="plan-stamp" aria-hidden="true">o mais contratado</span>
         <h3>Profissional</h3>
         <p class="plan-price">R$ 1.490</p>
         <p>Para negócio local que precisa de presença completa.</p>
@@ -254,27 +263,25 @@
 </section>
 
 <!-- FAQ -->
-<section class="section" id="faq">
+<section class="section reveal" id="faq" aria-labelledby="faq-title">
   <div class="wrap narrow">
     <div class="section-head">
-      <p class="kicker"><span class="kicker-rule"></span>Dúvidas comuns</p>
-      <h2>Perguntas que chegam toda semana.</h2>
+      <h2 id="faq-title">Perguntas que chegam toda semana.</h2>
     </div>
     <div class="faq" id="faqList">
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Em quanto tempo fica pronto?<span aria-hidden="true" class="plus"></span></button><div class="faq-a"><p>Landing em 3 a 7 dias úteis, site em 7 a 14. App depende do tamanho — o prazo vai por escrito antes de começar.</p></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Você escreve os textos?<span aria-hidden="true" class="plus"></span></button><div class="faq-a"><p>Sim. Eu reescrevo seu texto para vender e organizo suas fotos. Se faltar foto, usamos banco de imagens e deixo marcado o que vale trocar depois.</p></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Domínio e hospedagem estão inclusos?<span aria-hidden="true" class="plus"></span></button><div class="faq-a"><p>Não. Domínio custa cerca de R$ 40 por ano e hospedagem a partir de R$ 15 por mês, pagos direto às empresas. Eu configuro tudo sem cobrar a mais.</p></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">Como funciona o pagamento?<span aria-hidden="true" class="plus"></span></button><div class="faq-a"><p>Pix ou cartão, metade para começar e metade na entrega. Projeto maior pode dividir em três vezes.</p></div></div>
-      <div class="faq-item"><button class="faq-q" aria-expanded="false">E se eu não gostar do desenho?<span aria-hidden="true" class="plus"></span></button><div class="faq-a"><p>Você aprova o layout antes do código, com duas rodadas de ajuste. Depois de pronto, mais 15 dias de refinamento fino.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="faq1">Em quanto tempo fica pronto?<span aria-hidden="true" class="plus"></span></button><div class="faq-a" id="faq1" role="region"><p>Landing em 3 a 7 dias úteis, site em 7 a 14. App depende do tamanho — o prazo vai por escrito antes de começar.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="faq2">Você escreve os textos?<span aria-hidden="true" class="plus"></span></button><div class="faq-a" id="faq2" role="region"><p>Sim. Eu reescrevo seu texto para vender e organizo suas fotos. Se faltar foto, usamos banco de imagens e deixo marcado o que vale trocar depois.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="faq3">Domínio e hospedagem estão inclusos?<span aria-hidden="true" class="plus"></span></button><div class="faq-a" id="faq3" role="region"><p>Não. Domínio custa cerca de R$ 40 por ano e hospedagem a partir de R$ 15 por mês, pagos direto às empresas. Eu configuro tudo sem cobrar a mais.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="faq4">Como funciona o pagamento?<span aria-hidden="true" class="plus"></span></button><div class="faq-a" id="faq4" role="region"><p>Pix ou cartão, metade para começar e metade na entrega. Projeto maior pode dividir em três vezes.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false" aria-controls="faq5">E se eu não gostar do desenho?<span aria-hidden="true" class="plus"></span></button><div class="faq-a" id="faq5" role="region"><p>Você aprova o layout antes do código, com duas rodadas de ajuste. Depois de pronto, mais 15 dias de refinamento fino.</p></div></div>
     </div>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="cta-final">
+<section class="cta-final reveal" aria-labelledby="cta-title">
   <div class="wrap cta-box">
-    <p class="kicker light"><span class="kicker-rule"></span>Diagnóstico gratuito hoje</p>
-    <h2>Mande seu Instagram ou site atual e receba uma análise direta do que trava suas vendas.</h2>
+    <h2 id="cta-title">Mande seu Instagram ou site atual e receba uma análise direta do que trava suas vendas.</h2>
     <p>Resposta em até 2 horas úteis, sem compromisso. Se não fizer sentido, eu mesmo digo para não contratar.</p>
     <div class="hero-actions">
       <a class="btn btn-accent btn-large" href="https://wa.me/5511988896517?text=Ol%C3%A1%20IA%20Dev!%20Quero%20diagn%C3%B3stico%20gratuito." target="_blank" rel="noopener">Chamar no WhatsApp</a>
@@ -292,7 +299,7 @@
 </footer>
 
 <a class="whats-float" href="https://wa.me/5511988896517?text=Ol%C3%A1%20IA%20Dev!%20Vi%20o%20site." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">
-<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4Zm-3.2 3.8c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4 .7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4l-.4-.2-2-.9c-.3-.1-.5-.2-.7 0l-1 1.2c-.2.2-.4.3-.6.2-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.5L8.6 7.8c-.2-.3-.4-.3-.8-.3Z"/></svg>
+<svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true" role="img"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4Zm-3.2 3.8c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 3 4.7 4 .7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4l-.4-.2-2-.9c-.3-.1-.5-.2-.7 0l-1 1.2c-.2.2-.4.3-.6.2-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.5L8.6 7.8c-.2-.3-.4-.3-.8-.3Z"/></svg>
 </a>
 
 <script src="script.js"></script>
